@@ -4,3 +4,9 @@ node_modules/\n.env\n.env.*\n!.env.example\ndist/\ncoverage/\n.DS_Store\n
 server/firebase-service-account.json
 server/*firebase-adminsdk*.json
 server/service-account*.json
+
+# Local SQLite database files (never commit user data)
+server/data/
+*.db
+*.db-shm
+*.db-wal
